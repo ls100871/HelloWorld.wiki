@@ -1,16 +1,16 @@
 Overall
---------
+-------
 - Business
 - Collaboration/communication
 - Technical
 
 Business
--------
+--------
 - Offer/top-level schedule & agreement
 - Logistics
 
 Collaboration & communication
-----------
+-----------------------------
 - Calendar (done?)
 - Online collaboration tool 
     * Confluence/Atlassian: https://www.atlassian.com/
@@ -19,9 +19,10 @@ Collaboration & communication
     * dropbox
 - Set up weekly meeting
 - Email accounts, etc.
+- Tutorial & common docs to share
 
 Technical
---------
+---------
 - Algorithms
 - Github workflow
 - Development environment/tools
