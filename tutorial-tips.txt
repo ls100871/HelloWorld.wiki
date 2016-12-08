@@ -1,0 +1,13 @@
+Tutorial
+--------
+- Lpcxpresso
+    * download and install lpcxpresso from https://www.lpcware.com/lpcxpresso/download
+    * download lpcxpresso sample projects for LPC5411x from www.lpcware.com
+    * follow the lpcxpresso user guide to  import the sample project
+    * details from the doc file (to be attached)
+
+Tips
+----
+- use the following to cache password fir git (to skip password when cloning with https)
+
+    git config credential.helper osxkeychain
