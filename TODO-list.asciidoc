@@ -15,6 +15,7 @@ Collaboration & communication
 - Online collaboration tool 
     * Confluence/Atlassian: https://www.atlassian.com/
     * one alternative: https://www.bitrix24.com/alternatives/free-confluence-alternative.php
+    * alternatives in general: https://gist.github.com/mbbx6spp/925e4dd3763d72115e88
     * github probably can do many of them
     * dropbox
 - Set up weekly meeting
