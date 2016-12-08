@@ -11,3 +11,5 @@ Tips
 - use the following to cache password fir git (to skip password when cloning with https)
 
     git config credential.helper osxkeychain
+
+- eclipse GUI
