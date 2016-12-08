@@ -1,6 +1,30 @@
 Overall
 --------
-- online collaboration tool (github probably can do many of them)
-- github workflow
-- algorithm
+- Collaboration/communication
+- Technical
 - Business
+
+Business
+-------
+- Offer/top-level schedule & agreement
+- Logistics
+
+
+Collaboration/communication
+----------
+- Calendar (done?)
+- Online collaboration tool 
+    * Confluence/Atlassian
+    * github probably can do many of them
+- Set up weekly meeting
+- Email accounts, etc.
+
+Technical
+--------
+- Algorithms
+- Github workflow
+- Development environment/tools
+    * eclipse
+    * command line tools for compiling, etc.
+    * profiling
+- Hardware
