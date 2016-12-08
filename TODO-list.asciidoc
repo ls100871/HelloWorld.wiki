@@ -8,6 +8,7 @@ Business
 --------
 - Offer/top-level schedule & agreement
 - Logistics
+- laptops
 
 Collaboration & communication
 -----------------------------
