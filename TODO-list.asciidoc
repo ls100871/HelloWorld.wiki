@@ -25,7 +25,9 @@ Collaboration & communication
 Technical
 ---------
 - Algorithms
-- Github workflow
+- Workflow
+    * github workflow
+    * coding style guidelines
 - Development environment/tools
     * eclipse
     * command line tools for compiling, etc.
