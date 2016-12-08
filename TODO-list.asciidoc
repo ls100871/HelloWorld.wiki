@@ -35,3 +35,4 @@ Technical
     * command line tools for compiling, etc.
     * profiling
 - Hardware
+    * set up LPC5411x
