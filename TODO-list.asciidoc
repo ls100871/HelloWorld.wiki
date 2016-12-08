@@ -1,21 +1,24 @@
 Overall
 --------
+- Business
 - Collaboration/communication
 - Technical
-- Business
 
 Business
 -------
 - Offer/top-level schedule & agreement
 - Logistics
 
-
 Collaboration/communication
 ----------
 - Calendar (done?)
+
 - Online collaboration tool 
-    * Confluence/Atlassian
+    * Confluence/Atlassian: https://www.atlassian.com/
+    * one alternative: https://www.bitrix24.com/alternatives/free-confluence-alternative.php
     * github probably can do many of them
+    * dropbox
+
 - Set up weekly meeting
 - Email accounts, etc.
 
