@@ -1,0 +1,6 @@
+Overall
+--------
+- online collaboration tool (github probably can do many of them)
+- github workflow
+- algorithm
+- Business
