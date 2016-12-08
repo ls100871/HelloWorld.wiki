@@ -20,6 +20,7 @@ Collaboration & communication
     * github probably can do many of them
     * dropbox
 - Set up weekly meeting
+- Video/phone meetings
 - Email accounts, etc.
 - Tutorial & common docs to share
 
