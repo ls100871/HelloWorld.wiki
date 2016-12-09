@@ -17,7 +17,7 @@ Questions/blocking issues
 
 Business
 --------
-- Offer/top-level schedule & agreement
+- Offer/top-level schedule & agreement (by 12/11)
 - Logistics
 - laptops
 
@@ -25,15 +25,11 @@ Collaboration & communication
 -----------------------------
 - Calendar (done?)
 - Online collaboration tool 
-    * Confluence/Atlassian: https://www.atlassian.com/
-    * one alternative: https://www.bitrix24.com/alternatives/free-confluence-alternative.php
-    * alternatives in general: https://gist.github.com/mbbx6spp/925e4dd3763d72115e88
-    * another list of alternatives: http://alternativeto.net/software/confluence/
     * github probably can do many of them
-    * dropbox
-- Set up weekly meeting
+    * dropbox a bit later?
+- Set up weekly meeting & weekly report
 - Video/phone meetings
-- Email accounts, etc.
+- Email accounts, etc. (later)
 - Tutorial & common docs to share
 
 Technical
@@ -48,3 +44,11 @@ Technical
     * profiling
 - Hardware
     * set up LPC5411x
+
+Past topics
+-----------
+- collaboration tools (later)
+    * Confluence/Atlassian: https://www.atlassian.com/
+    * one alternative: https://www.bitrix24.com/alternatives/free-confluence-alternative.php
+    * alternatives in general: https://gist.github.com/mbbx6spp/925e4dd3763d72115e88
+    * another list of alternatives: http://alternativeto.net/software/confluence/
